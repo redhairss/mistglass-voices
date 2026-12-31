@@ -1,0 +1,15 @@
+*
+!.gitignore
+!README.md
+!helper.py
+!voices.py
+!build.py
+!words.py
+!say.py
+!fixes.txt
+!test_helper.py
+!test_alive.py
+!reply_test.lua
+!scenes.py
+!pack/
+!pack/*

@@ -1,0 +1,14 @@
+MISTGLASS VOICES is made of other people's work:
+
+  Kokoro-82M, the voice model, by hexgrad           Apache License 2.0 (model\LICENSE)   https://huggingface.co/hexgrad/Kokoro-82M
+  sherpa-onnx, runs the model, by the k2-fsa team   Apache License 2.0                   https://github.com/k2-fsa/sherpa-onnx
+  ONNX Runtime, by Microsoft                        MIT License                          https://github.com/microsoft/onnxruntime
+  espeak-ng, pronunciation (inside sherpa-onnx, its data in model\espeak-ng-data, and used to make the lists model\ffxi-us.txt and ffxi-gb.txt)
+                                                    GNU GPL version 3                    https://github.com/espeak-ng/espeak-ng
+  Python 3.12, by the Python Software Foundation    PSF License (LICENSE.txt)            https://www.python.org
+
+helper.py and voices.py are ours, under the GNU GPL version 3. All source code is at the addresses above and at
+https://github.com/redhairss/mistglass-voices
+
+The voices are Kokoro's own. None is a copy of an actor from the game. No game text or sound is in this download.
+A fan project, not connected to Square Enix.
